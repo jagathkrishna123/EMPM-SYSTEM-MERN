@@ -1,10 +1,17 @@
 import React from 'react';
 import { NavLink } from 'react-router-dom';
+import { BadgePlus } from 'lucide-react';
+import { HiOutlineUsers } from "react-icons/hi2";
+import { TbSchool } from "react-icons/tb";
+import { PiStudentDuotone } from "react-icons/pi";
+
+
+
+
 import { 
   LayoutDashboard, 
   Users, 
   ClipboardList, 
-  ReceiptIndianRupee, 
   Settings, 
   LogOut,
   ShieldCheck
@@ -13,10 +20,11 @@ import {
 const AdminSidebar = () => {
   const menuItems = [
     { name: 'Dashboard', path: '/admin', icon: <LayoutDashboard size={20} /> },
-    { name: 'Employees', path: '/admin/admin-employee', icon: <Users size={20} /> },
-    { name: 'Leave Requests', path: '/admin/leave', icon: <ClipboardList size={20} /> },
-    { name: 'Payroll', path: '/admin/payslips', icon: <ReceiptIndianRupee size={20} /> },
-    { name: 'Settings', path: '/admin/settings', icon: <Settings size={20} /> },
+    { name: 'Department', path: '/admin/admin-adddepartment', icon: <TbSchool size={20} /> },
+    { name: 'Add Teacher', path: '/admin/admin-addteacher', icon: <BadgePlus size={20} /> },
+    { name: 'Teachers', path: '/admin/admin-allteachers', icon: <HiOutlineUsers size={20} /> },
+    { name: 'Add students', path: '/admin/admin-addstudents', icon: <PiStudentDuotone size={20} /> },
+    { name: 'All students', path: '/admin/admin-allstudents', icon: <BadgePlus size={20} /> },
   ];
   
 
